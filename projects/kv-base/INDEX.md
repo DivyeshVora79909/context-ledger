@@ -16,6 +16,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [distributed-checks](topics/distributed-scheduling.json) | proposal | tests, workers, distributed, recovery, latency | warm-cache-witness, shared-claim, execution-witnesses |
 | [drift-policy](topics/ram-estimates.json) | proposal | drift, ram, prediction, backlog | reconciler-baseline, scheduling-views |
 | [due-priority](topics/dispatch-and-delivery.json) | proposal | priority, queue, avl, scheduling, monoid | multi-index-policy, priority-reservation, eligibility-first |
+| [dynamic-placement](topics/distributed-scheduling.json) | proposal | distributed, scheduler, partition, rebalance, capacity, automation | scheduler-placement, lane-allocation, refresh-signal, shared-claim |
 | [edge-support](topics/identity-and-edges.json) | fact | dag, reachability, authorization, edges | protected-authorization |
 | [eligibility-first](topics/scheduling.json) | rule | scheduling, constraints, priority | resource-conditions, priority-budget |
 | [engine-independent](topics/catalog-and-indexes.json) | rule | architecture, storage | — |
