@@ -8,6 +8,7 @@ Select the narrowest relevant topic. Project links lead to individual IDs.
 | [foundations](projects/foundations/INDEX.md) | [experiments](projects/foundations/topics/experiments.json) | batching, constraints, foundationdb, frontier, generation, pages, reads, rollback, storage, surrealdb, testing, transactions |
 | [foundations](projects/foundations/INDEX.md) | [ordered-indexes](projects/foundations/topics/ordered-indexes.json) | algebra, avl, frontier, index, intervals, monoid, parallel, range, rank, reactivity, reads, span, statistics, work |
 | [general](projects/general/INDEX.md) | [agents](projects/general/topics/agents.json) | agents, cost, handoff, luna, permission, quota, retrieval, senior, skepticism, tests, tokens, verification, workflow |
+| [kv-base](projects/kv-base/INDEX.md) | [architecture](projects/kv-base/topics/architecture.json) | architecture, async, atomic, convergence, derived, distributed, effects, eventual, feedback, identity, intent, jobs, overview, permissions, ranking, scheduling, schema, strict, sync, vision, webhooks |
 | [kv-base](projects/kv-base/INDEX.md) | [catalog-and-indexes](projects/kv-base/topics/catalog-and-indexes.json) | architecture, avl, catalog, coalescing, computed, declarations, fields, index, membership, overlay, packing, participants, projection, references, resource, shadow, storage, transactions |
 | [kv-base](projects/kv-base/INDEX.md) | [derivation-and-state](projects/kv-base/topics/derivation-and-state.json) | audit, dag, derivation, history, recompute, state, summaries, transactions, validation |
 | [kv-base](projects/kv-base/INDEX.md) | [dispatch-and-delivery](projects/kv-base/topics/dispatch-and-delivery.json) | accuracy, authentication, authorization, avl, bounds, capacity, client, coalescing, conflict, correlation, deduplication, dispatch, distributed, failover, feedback, headers, host, idempotency, identity, inbox, lanes, lease, memory, model, monoid, ordering, origin, priority, provider, queue, quota, ranking, recovery, retry, routing, scheduler, scheduling, schema, server, summary, tests, time, transaction, webhooks, worker, workers |
@@ -20,9 +21,11 @@ Select the narrowest relevant topic. Project links lead to individual IDs.
 | [kv-base](projects/kv-base/INDEX.md) | [open-boundaries](projects/kv-base/topics/open-boundaries.json) | automation, bitsets, dependencies, fan-in, join, maintenance, migration, reactivity, representation, scope, services, tests, webhooks |
 | [kv-base](projects/kv-base/INDEX.md) | [ram-estimates](projects/kv-base/topics/ram-estimates.json) | backlog, buffers, cardinality, delta, drift, estimates, extrema, memory, minimum, mode, monoid, prediction, ram, rank, removal, revision, scale, statistics, tests, uncertainty, variance |
 | [kv-base](projects/kv-base/INDEX.md) | [resources-and-authorization](projects/kv-base/topics/resources-and-authorization.json) | authorization, capacity, isolation, memory, metrics, privacy, scaling, tenant |
+| [kv-base](projects/kv-base/INDEX.md) | [review-evidence](projects/kv-base/topics/review-evidence.json) | aggregation, audit, baseline, capacity, concurrency, contracts, evidence, generation, history, installation, integrity, layout, ordering, packing, passkey, rebuild, reconciliation, review, stale, tests, transactional, transitions, validation, writers |
 | [kv-base](projects/kv-base/INDEX.md) | [root-storage](projects/kv-base/topics/root-storage.json) | analytics, avl, coalescing, complexity, contention, derived, dirty, estimates, example, keys, markers, owner, range, roots, scan, shards, storage, tenant |
 | [kv-base](projects/kv-base/INDEX.md) | [scheduling](projects/kv-base/topics/scheduling.json) | capacity, constraints, cpu, determinism, feedback, implementation, memory, owner, priority, quota, reservation, scheduling, tenant |
-| [kv-base](projects/kv-base/INDEX.md) | [verification](projects/kv-base/topics/verification.json) | audit, drift, join, performance, quota, reconciliation, review, storage, tests, verification, workflow |
+| [kv-base](projects/kv-base/INDEX.md) | [settlement](projects/kv-base/topics/settlement.json) | access, activation, aliases, authority, balance, bulk, coverage, cursor, dag, dependency, empty, generation, integrity, keys, layout, maintenance, migration, monoid, order, origin, owner, packing, pagination, participants, permissions, prefix, propagation, queries, range, reactivity, rebuild, references, reverse, schema, settlement, slots, state, summary, tenant, transfer, validation, visibility |
+| [kv-base](projects/kv-base/INDEX.md) | [verification](projects/kv-base/topics/verification.json) | acceptance, audit, baseline, deployment, drift, gates, join, performance, quota, reconciliation, review, storage, tests, verification, workflow |
 
 ## Cross-project links
 
@@ -30,7 +33,9 @@ Select the narrowest relevant topic. Project links lead to individual IDs.
 - kv-base/exact-avl → foundations/ordered-indexes
 - kv-base/merge-statistics → foundations/summary-laws
 - kv-base/mutable-order → foundations/interval-stabbing
+- kv-base/ordered-validation → foundations/summary-laws
 - kv-base/recent-states → foundations/summary-laws
 - kv-base/review-handoff → general/delegation
 - kv-base/test-first → context-ledger/compact-reports
+- kv-base/tracked-dependency → foundations/interval-stabbing
 - kv-base/write-cost → foundations/ordered-indexes
