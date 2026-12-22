@@ -11,14 +11,17 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [bounded-estimators](topics/resources-and-authorization.json) | rule | memory, capacity | — |
 | [business-function-boundary](topics/derivation-and-state.json) | rule | derivation, summaries | — |
 | [deferred-tools](topics/open-boundaries.json) | open | maintenance, scope, migration, tests, automation | test-first, eligibility-first |
+| [delivery-witnesses](topics/dispatch-and-delivery.json) | proposal | webhooks, ordering, coalescing, tests, retry | test-first, reactivity-services-webhooks |
 | [derived-tree](topics/root-storage.json) | fact | derived, roots, storage, keys | marker-layout, owner-example |
 | [drift-policy](topics/ram-estimates.json) | proposal | drift, ram, prediction, backlog | reconciler-baseline, scheduling-views |
+| [due-priority](topics/dispatch-and-delivery.json) | proposal | priority, queue, avl, scheduling, monoid | priority-reservation, eligibility-first, resource-conditions |
 | [edge-support](topics/identity-and-edges.json) | fact | dag, reachability, authorization, edges | protected-authorization |
 | [eligibility-first](topics/scheduling.json) | rule | scheduling, constraints, priority | resource-conditions, priority-budget |
 | [engine-independent](topics/catalog-and-indexes.json) | rule | architecture, storage | — |
 | [estimate-limits](topics/ram-estimates.json) | fact | ram, uncertainty, drift, extrema | bounded-estimators |
 | [estimate-path](topics/ram-estimates.json) | fact | ram, estimates, buffers, delta | drift-policy, estimate-limits |
 | [estimate-witnesses](topics/verification.json) | proposal | tests, drift, reconciliation | estimate-path, independent-recompute |
+| [event-identity](topics/dispatch-and-delivery.json) | proposal | webhooks, idempotency, deduplication, correlation, identity | delivery-witnesses, atomic-final-checks |
 | [eventual-dag](topics/derivation-and-state.json) | rule | derivation, dag | independent-recompute, atomic-final-checks |
 | [exact-avl](topics/catalog-and-indexes.json) | fact | index, avl | foundations/ordered-indexes |
 | [execution-witnesses](topics/job-execution.json) | proposal | tests, async, recovery | test-first, handler-registry, lease-batch |
@@ -28,10 +31,12 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [feedback-open](topics/scheduling.json) | open | scheduling, feedback, determinism | — |
 | [feedback-policy](topics/scheduling.json) | proposal | scheduling, feedback, capacity | bounded-estimators, feedback-open |
 | [handler-registry](topics/job-execution.json) | proposal | async, handler, registry, parked, recovery | resume-policy |
+| [inbox-baseline](topics/dispatch-and-delivery.json) | fact | webhooks, provider, headers, inbox, transaction | event-identity, lease-outcome |
 | [independent-recompute](topics/derivation-and-state.json) | rule | recompute, audit | — |
 | [job-record](topics/job-summary.json) | decision | async, jobs, state, timeline | state-histories, job-view |
 | [job-view](topics/job-summary.json) | proposal | async, join, projection, owner, tenant | multi-child-policy, single-parent-limit, atomic-final-checks |
 | [join-witnesses](topics/verification.json) | proposal | tests, join, quota | job-view, test-first |
+| [lane-capacity](topics/dispatch-and-delivery.json) | proposal | feedback, workers, webhooks, memory, capacity, recovery | feedback-policy, waiting-inventory, lease-outcome |
 | [lease-batch](topics/job-execution.json) | proposal | async, lease, workers, dispatch | eligibility-first, lease-outcome |
 | [lease-outcome](topics/job-execution.json) | proposal | async, lease, retry, fencing, provider | protected-effects, expiry-index |
 | [marker-layout](topics/root-storage.json) | fact | dirty, keys, markers, shards | marker-scan |
@@ -51,6 +56,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [private-grant](topics/effects-and-boundaries.json) | proposal | sync, file, tokens, authorization | protected-authorization |
 | [protected-authorization](topics/resources-and-authorization.json) | rule | authorization, privacy | — |
 | [protected-effects](topics/effects-and-boundaries.json) | rule | effects, security | — |
+| [queue-order-witness](topics/dispatch-and-delivery.json) | evidence | queue, priority, ordering, tests | due-priority, eligibility-first |
 | [ram-budget](topics/ram-estimates.json) | rule | memory, ram, scale, cardinality | scheduling-views |
 | [reactivity-services-webhooks](topics/open-boundaries.json) | open | reactivity, services, webhooks | async-sync-boundary, lease-outcome |
 | [recent-states](topics/job-summary.json) | proposal | timeline, suffix, state, transitions | state-histories, foundations/summary-laws |
@@ -81,4 +87,6 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [unique-membership](topics/catalog-and-indexes.json) | rule | index, membership | exact-avl |
 | [verified-contact](topics/effects-and-boundaries.json) | proposal | identity, contact | — |
 | [waiting-inventory](topics/feedback.json) | fact | scheduler, memory, scale | ram-budget, acceptance |
+| [webhook-routing](topics/dispatch-and-delivery.json) | proposal | webhooks, inbox, routing, schema, authentication | reactivity-services-webhooks, writer-context, inbox-baseline |
 | [write-cost](topics/root-storage.json) | rule | complexity, contention, tenant, owner, avl | shared-multiorder, foundations/ordered-indexes |
+| [writer-context](topics/dispatch-and-delivery.json) | proposal | authorization, client, server, worker, webhooks, origin | transition-authority, protected-authorization |
