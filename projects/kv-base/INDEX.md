@@ -14,7 +14,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [delivery-witnesses](topics/dispatch-and-delivery.json) | proposal | webhooks, ordering, coalescing, tests, retry | test-first, reactivity-services-webhooks |
 | [derived-tree](topics/root-storage.json) | fact | derived, roots, storage, keys | marker-layout, owner-example |
 | [drift-policy](topics/ram-estimates.json) | proposal | drift, ram, prediction, backlog | reconciler-baseline, scheduling-views |
-| [due-priority](topics/dispatch-and-delivery.json) | proposal | priority, queue, avl, scheduling, monoid | priority-reservation, eligibility-first, resource-conditions |
+| [due-priority](topics/dispatch-and-delivery.json) | proposal | priority, queue, avl, scheduling, monoid | multi-index-policy, priority-reservation, eligibility-first |
 | [edge-support](topics/identity-and-edges.json) | fact | dag, reachability, authorization, edges | protected-authorization |
 | [eligibility-first](topics/scheduling.json) | rule | scheduling, constraints, priority | resource-conditions, priority-budget |
 | [engine-independent](topics/catalog-and-indexes.json) | rule | architecture, storage | — |
@@ -36,6 +36,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [job-record](topics/job-summary.json) | decision | async, jobs, state, timeline | state-histories, job-view |
 | [job-view](topics/job-summary.json) | proposal | async, join, projection, owner, tenant | multi-child-policy, single-parent-limit, atomic-final-checks |
 | [join-witnesses](topics/verification.json) | proposal | tests, join, quota | job-view, test-first |
+| [lane-allocation](topics/dispatch-and-delivery.json) | decision | lanes, workers, capacity, host, webhooks | lane-capacity, shared-claim, webhook-concurrency |
 | [lane-capacity](topics/dispatch-and-delivery.json) | proposal | feedback, workers, webhooks, memory, capacity, recovery | feedback-policy, waiting-inventory, lease-outcome |
 | [lease-batch](topics/job-execution.json) | proposal | async, lease, workers, dispatch | eligibility-first, lease-outcome |
 | [lease-outcome](topics/job-execution.json) | proposal | async, lease, retry, fencing, provider | protected-effects, expiry-index |
@@ -45,6 +46,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [merge-statistics](topics/ram-estimates.json) | rule | statistics, variance, mode, rank, monoid | foundations/summary-laws |
 | [minimum-witness](topics/ram-estimates.json) | evidence | minimum, removal, estimates, uncertainty, tests | estimate-limits, estimate-witnesses |
 | [multi-child-policy](topics/open-boundaries.json) | open | join, fan-in, dependencies | job-view |
+| [multi-index-policy](topics/dispatch-and-delivery.json) | decision | scheduler, priority, feedback, ranking, time, model | eligibility-first, scheduling-views, replay-decision, ranking-coverage |
 | [mutable-order](topics/identity-and-edges.json) | rule | keys, ordering, update, cursor | reference-checks, foundations/interval-stabbing |
 | [owner-example](topics/root-storage.json) | evidence | owner, example, analytics, derived | derived-tree, tenant-isolation |
 | [participant-role](topics/catalog-and-indexes.json) | fact | membership, resource, participants | unique-membership |
@@ -58,6 +60,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [protected-effects](topics/effects-and-boundaries.json) | rule | effects, security | — |
 | [queue-order-witness](topics/dispatch-and-delivery.json) | evidence | queue, priority, ordering, tests | due-priority, eligibility-first |
 | [ram-budget](topics/ram-estimates.json) | rule | memory, ram, scale, cardinality | scheduling-views |
+| [ranking-coverage](topics/dispatch-and-delivery.json) | proposal | scheduler, ranking, summary, accuracy, bounds | stable-ranking, merge-statistics |
 | [reactivity-services-webhooks](topics/open-boundaries.json) | open | reactivity, services, webhooks | async-sync-boundary, lease-outcome |
 | [recent-states](topics/job-summary.json) | proposal | timeline, suffix, state, transitions | state-histories, foundations/summary-laws |
 | [reconciler-baseline](topics/feedback.json) | fact | feedback, reconciliation, drift, controller | estimate-path |
@@ -72,6 +75,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [scheduler-baseline](topics/scheduling.json) | fact | scheduling, implementation, feedback | eligibility-first |
 | [scheduling-views](topics/feedback.json) | proposal | scheduler, ranking, feedback, ram | feedback-policy, priority-open, resource-conditions |
 | [shadow-input](topics/catalog-and-indexes.json) | proposal | projection, shadow, computed, fields | business-function-boundary |
+| [shared-claim](topics/dispatch-and-delivery.json) | proposal | workers, conflict, lease, distributed, quota, dispatch | lease-batch, lease-outcome, priority-reservation, execution-witnesses |
 | [shared-events](topics/job-summary.json) | proposal | polymorphic, state, permissions | transition-authority, reference-checks |
 | [shared-multiorder](topics/catalog-and-indexes.json) | fact | index, packing, overlay, coalescing | unique-membership |
 | [single-parent-limit](topics/job-summary.json) | fact | async, join, derived, implementation | derived-tree |
@@ -87,6 +91,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [unique-membership](topics/catalog-and-indexes.json) | rule | index, membership | exact-avl |
 | [verified-contact](topics/effects-and-boundaries.json) | proposal | identity, contact | — |
 | [waiting-inventory](topics/feedback.json) | fact | scheduler, memory, scale | ram-budget, acceptance |
+| [webhook-concurrency](topics/dispatch-and-delivery.json) | open | webhooks, workers, ordering, capacity, failover | delivery-witnesses, shared-claim, event-identity |
 | [webhook-routing](topics/dispatch-and-delivery.json) | proposal | webhooks, inbox, routing, schema, authentication | reactivity-services-webhooks, writer-context, inbox-baseline |
 | [write-cost](topics/root-storage.json) | rule | complexity, contention, tenant, owner, avl | shared-multiorder, foundations/ordered-indexes |
 | [writer-context](topics/dispatch-and-delivery.json) | proposal | authorization, client, server, worker, webhooks, origin | transition-authority, protected-authorization |
