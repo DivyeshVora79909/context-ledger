@@ -1,0 +1,34 @@
+# Topic directory
+
+Select the narrowest relevant topic. Project links lead to individual IDs.
+
+| Project | Topic | Tags |
+| --- | --- | --- |
+| [context-ledger](projects/context-ledger/INDEX.md) | [workflow](projects/context-ledger/topics/workflow.json) | automation, bootstrap, clients, communication, evidence, graph, indexing, language, portability, precision, retrieval, scope, uncertainty, verification, writing |
+| [foundations](projects/foundations/INDEX.md) | [experiments](projects/foundations/topics/experiments.json) | batching, constraints, foundationdb, frontier, generation, pages, reads, rollback, storage, surrealdb, testing, transactions |
+| [foundations](projects/foundations/INDEX.md) | [ordered-indexes](projects/foundations/topics/ordered-indexes.json) | algebra, avl, frontier, index, intervals, monoid, parallel, range, rank, reactivity, reads, span, statistics, work |
+| [general](projects/general/INDEX.md) | [agents](projects/general/topics/agents.json) | agents, cost, handoff, luna, permission, quota, retrieval, senior, skepticism, tests, tokens, verification, workflow |
+| [kv-base](projects/kv-base/INDEX.md) | [catalog-and-indexes](projects/kv-base/topics/catalog-and-indexes.json) | architecture, avl, catalog, coalescing, computed, declarations, fields, index, membership, overlay, packing, participants, projection, references, resource, shadow, storage, transactions |
+| [kv-base](projects/kv-base/INDEX.md) | [derivation-and-state](projects/kv-base/topics/derivation-and-state.json) | audit, dag, derivation, history, recompute, state, summaries, transactions, validation |
+| [kv-base](projects/kv-base/INDEX.md) | [effects-and-boundaries](projects/kv-base/topics/effects-and-boundaries.json) | ai, async, authorization, contact, effects, external, file, idempotency, identity, passkeys, security, sync, tokens, transactions |
+| [kv-base](projects/kv-base/INDEX.md) | [feedback](projects/kv-base/topics/feedback.json) | capacity, controller, cost, cpu, determinism, drift, feedback, memory, normalization, ram, ranking, reconciliation, replay, scale, scheduler, starvation, time |
+| [kv-base](projects/kv-base/INDEX.md) | [identity-and-edges](projects/kv-base/topics/identity-and-edges.json) | authorization, cursor, dag, edges, identity, keys, many-to-many, ordering, product, reachability, storage, timestamp, update, uuid, warehouse |
+| [kv-base](projects/kv-base/INDEX.md) | [job-execution](projects/kv-base/topics/job-execution.json) | async, dispatch, fencing, handler, lease, parked, provider, recovery, registry, retry, tests, timeout, workers |
+| [kv-base](projects/kv-base/INDEX.md) | [job-summary](projects/kv-base/topics/job-summary.json) | async, authorization, derived, history, implementation, jobs, join, owner, permissions, polymorphic, projection, state, suffix, tenant, timeline, transitions, validation |
+| [kv-base](projects/kv-base/INDEX.md) | [open-boundaries](projects/kv-base/topics/open-boundaries.json) | automation, bitsets, dependencies, fan-in, join, maintenance, migration, reactivity, representation, scope, services, tests, webhooks |
+| [kv-base](projects/kv-base/INDEX.md) | [ram-estimates](projects/kv-base/topics/ram-estimates.json) | backlog, buffers, cardinality, delta, drift, estimates, extrema, memory, minimum, mode, monoid, prediction, ram, rank, removal, revision, scale, statistics, tests, uncertainty, variance |
+| [kv-base](projects/kv-base/INDEX.md) | [resources-and-authorization](projects/kv-base/topics/resources-and-authorization.json) | authorization, capacity, isolation, memory, metrics, privacy, scaling, tenant |
+| [kv-base](projects/kv-base/INDEX.md) | [root-storage](projects/kv-base/topics/root-storage.json) | analytics, avl, coalescing, complexity, contention, derived, dirty, estimates, example, keys, markers, owner, range, roots, scan, shards, storage, tenant |
+| [kv-base](projects/kv-base/INDEX.md) | [scheduling](projects/kv-base/topics/scheduling.json) | capacity, constraints, cpu, determinism, feedback, implementation, memory, owner, priority, quota, reservation, scheduling, tenant |
+| [kv-base](projects/kv-base/INDEX.md) | [verification](projects/kv-base/topics/verification.json) | audit, drift, join, performance, quota, reconciliation, review, storage, tests, verification, workflow |
+
+## Cross-project links
+
+- general/compact-brief → context-ledger/compact-reports
+- kv-base/exact-avl → foundations/ordered-indexes
+- kv-base/merge-statistics → foundations/summary-laws
+- kv-base/mutable-order → foundations/interval-stabbing
+- kv-base/recent-states → foundations/summary-laws
+- kv-base/review-handoff → general/delegation
+- kv-base/test-first → context-ledger/compact-reports
+- kv-base/write-cost → foundations/ordered-indexes

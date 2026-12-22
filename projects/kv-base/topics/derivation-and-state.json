@@ -1,0 +1,7 @@
+[
+  {"id":"atomic-final-checks","kind":"rule","text":"Stage sources, strict derived values and their index edits together. Validate final state and commit all or none. Enqueue eventual work in that same transaction.","tags":["transactions","validation"],"source":"DivyeshVora79909/kv-base@2cf164b CONTEXT.md"},
+  {"id":"eventual-dag","kind":"rule","text":"Acyclic eventual projections must converge to fresh source totals after drain, including rebuild and restart. Coalesce durable markers by source and propagate changes to subscribed descendants.","tags":["derivation","dag"],"source":"user design discussion 2026-12-21","links":["independent-recompute","atomic-final-checks"]},
+  {"id":"independent-recompute","kind":"rule","text":"Keep an independent full-source recomputation path for audits and rebuild validation.","tags":["recompute","audit"],"source":"DivyeshVora79909/kv-base@2cf164b docs/api.md"},
+  {"id":"business-function-boundary","kind":"rule","text":"When a consumed input changes, recalculate affected arbitrary business functions, including time-dependent rules. A monoid can update compatible summaries, but cannot replace this evaluation.","tags":["derivation","summaries"],"source":"user design discussion 2026-12-21"},
+  {"id":"state-histories","kind":"rule","text":"State transitions use server-controlled chronological append-only histories. The current record must agree with the last state, including after reopen and clock rollback.","tags":["state","history"],"source":"user design discussion 2026-12-21","links":["exact-avl"]}
+]

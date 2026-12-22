@@ -1,0 +1,6 @@
+[
+  {"id":"tenant-isolation","kind":"rule","text":"Isolate strict transactional roots by tenant. Require explicit shared scope for cross-tenant quotas or analytics. Shared computation grants no additional read permission.","tags":["tenant","isolation"],"source":"DivyeshVora79909/kv-base@2cf164b CONTEXT.md"},
+  {"id":"protected-authorization","kind":"rule","text":"Derive tenant and actor on the server. Enforce resource permission, ownership and secret redaction at use time.","tags":["authorization","privacy"],"source":"DivyeshVora79909/kv-base@2cf164b CONTEXT.md"},
+  {"id":"bounded-estimators","kind":"rule","text":"Bound active and processing buffers and cached partitions. Report unknown or unbounded uncertainty explicitly. Authorization, quotas and claims require durable checks.","tags":["memory","capacity"],"source":"user design discussion 2026-12-21"},
+  {"id":"measured-work","kind":"rule","text":"Prefer scalable low-maintenance paths with predictable measured keys, bytes, batches and retries.","tags":["scaling","metrics"],"source":"user design discussion 2026-12-21"}
+]
