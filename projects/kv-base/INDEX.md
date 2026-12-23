@@ -12,10 +12,12 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [bounded-estimators](topics/resources-and-authorization.json) | rule | memory, capacity | — |
 | [branch-suite](topics/verification.json) | evidence | review, tests, baseline, verification | contract-review, review-risks |
 | [business-function-boundary](topics/derivation-and-state.json) | rule | derivation, summaries | — |
+| [cache-choice](topics/decision-policy.json) | open | distributed, ram, cache, placement, scaling, cost | ram-budget, scheduler-placement, dynamic-placement, lane-capacity |
 | [challenge-limit](topics/review-evidence.json) | evidence | review, capacity, passkey, concurrency | verified-contact, external-passkeys |
 | [consistency-boundary](topics/architecture.json) | rule | vision, derived, atomic, convergence, strict, eventual | topological-settlement, ordered-validation, atomic-final-checks, eventual-dag, safe-activation, job-view |
 | [contract-review](topics/review-evidence.json) | evidence | review, evidence, tests, baseline, contracts | test-first, writer-parity, projection-rollout, worker-takeover, packed-parity, history-parity, challenge-limit |
 | [cursor-meaning](topics/settlement.json) | rule | queries, order, cursor, pagination | stable-sort, mutable-order, authority-scope |
+| [decision-schema](topics/decision-policy.json) | proposal | schema, model, json, features, scheduling, ranking, types | policy-inputs, job-view, scheduling-control, transition-authority, shared-claim |
 | [declaration-binding](topics/settlement.json) | rule | schema, participants, aliases, origin, slots | prepared-catalog, participant-role, unique-membership, reference-coverage |
 | [deferred-tools](topics/open-boundaries.json) | open | maintenance, scope, migration, tests, automation | test-first, eligibility-first |
 | [delivery-witnesses](topics/dispatch-and-delivery.json) | proposal | webhooks, ordering, coalescing, tests, retry | test-first, reactivity-services-webhooks |
@@ -50,6 +52,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [job-record](topics/job-summary.json) | decision | async, jobs, state, timeline | state-histories, job-view |
 | [job-view](topics/job-summary.json) | proposal | async, join, projection, owner, tenant | multi-child-policy, single-parent-limit, atomic-final-checks |
 | [join-witnesses](topics/verification.json) | proposal | tests, join, quota | job-view, test-first |
+| [joint-eligibility](topics/decision-policy.json) | proposal | tests, ranking, summary, memory, eligibility, information | decision-schema, ranking-coverage, merge-statistics |
 | [lane-allocation](topics/dispatch-and-delivery.json) | decision | lanes, workers, capacity, host, webhooks | lane-capacity, shared-claim, webhook-concurrency |
 | [lane-capacity](topics/dispatch-and-delivery.json) | proposal | feedback, workers, webhooks, memory, capacity, recovery | feedback-policy, waiting-inventory, lease-outcome |
 | [layout-parity](topics/settlement.json) | rule | layout, keys, packing, migration, integrity | packed-parity, exact-avl, shared-multiorder, mutable-order |
@@ -60,6 +63,8 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [measured-work](topics/resources-and-authorization.json) | rule | scaling, metrics | — |
 | [merge-statistics](topics/ram-estimates.json) | rule | statistics, variance, mode, rank, monoid | foundations/summary-laws |
 | [minimum-witness](topics/ram-estimates.json) | evidence | minimum, removal, estimates, uncertainty, tests | estimate-limits, estimate-witnesses |
+| [missing-webhooks](topics/decision-policy.json) | proposal | webhooks, recovery, polling, missing, reconciliation, provider, cursor | recovery-actions, event-identity, reactivity-services-webhooks, delivery-witnesses |
+| [model-choice](topics/decision-policy.json) | open | model, neural, prediction, feedback, cost, latency, measurement | decision-schema, replay-decision, joint-eligibility, deferred-tools |
 | [multi-child-policy](topics/open-boundaries.json) | open | join, fan-in, dependencies | job-view, join-witnesses, single-parent-limit, topological-settlement |
 | [multi-index-policy](topics/dispatch-and-delivery.json) | decision | scheduler, priority, feedback, ranking, time, model | eligibility-first, scheduling-views, replay-decision, ranking-coverage |
 | [mutable-order](topics/identity-and-edges.json) | rule | keys, ordering, update, cursor | reference-checks, foundations/interval-stabbing |
@@ -68,6 +73,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [packed-parity](topics/review-evidence.json) | evidence | review, layout, packing, ordering, rebuild | shared-multiorder, exact-avl |
 | [participant-role](topics/catalog-and-indexes.json) | fact | membership, resource, participants | unique-membership |
 | [point-summary](topics/root-storage.json) | fact | roots, keys, complexity, contention, estimates | estimate-path, write-cost, marker-layout |
+| [policy-inputs](topics/decision-policy.json) | open | schema, scheduling, cpu, memory, time, constraints, defaults | resource-conditions, feedback-open, job-record, multi-index-policy |
 | [prepared-catalog](topics/catalog-and-indexes.json) | decision | catalog, declarations | — |
 | [priority-budget](topics/scheduling.json) | decision | scheduling, priority, quota, tenant, owner | priority-reservation, priority-open, recent-states |
 | [priority-open](topics/scheduling.json) | open | scheduling, priority, quota | priority-reservation |
@@ -83,6 +89,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [recent-states](topics/job-summary.json) | proposal | timeline, suffix, state, transitions | state-histories, foundations/summary-laws |
 | [reconciler-baseline](topics/feedback.json) | fact | feedback, reconciliation, drift, controller | estimate-path |
 | [record-identity](topics/identity-and-edges.json) | fact | keys, uuid, storage, identity | stable-sort |
+| [recovery-actions](topics/decision-policy.json) | proposal | async, webhooks, reconciliation, handlers, timeout, recovery | decision-schema, handler-registry, lease-outcome, webhook-routing, lane-capacity |
 | [reference-checks](topics/catalog-and-indexes.json) | rule | references, transactions | — |
 | [reference-coverage](topics/settlement.json) | rule | references, reverse, origin, coverage | reference-checks, sparse-pairs |
 | [refresh-signal](topics/distributed-scheduling.json) | proposal | ram, invalidation, reconciliation, version, recovery | marker-scan, estimate-path, scheduler-placement |
