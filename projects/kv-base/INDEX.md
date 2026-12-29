@@ -131,7 +131,9 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [state-histories](topics/derivation-and-state.json) | rule | state, history | exact-avl |
 | [statistics-first](topics/async-contract.json) | proposal | statistics, feedback, signals, model, training, prediction | model-choice, multi-index-policy, work-progress, joint-eligibility |
 | [suffix-witness](topics/async-contract.json) | evidence | email, tests, history, summary, compression | guard-summary, independent-recompute |
+| [summary-batch-trial](topics/derivation-and-state.json) | evidence | tests, batch, sharding, summary, layers, delta | summary-storage, delta-trial |
 | [summary-checks](topics/job-summary.json) | proposal | authorization, transitions, state, history, validation | recent-states, priority-budget, transition-authority |
+| [summary-storage](topics/derivation-and-state.json) | proposal | layers, summary, contention, sharding, prediction, indexes, eventual | eventual-dag, durable-deltas, projection-boundary, decision-schema, merge-statistics, write-cost |
 | [summary-visibility](topics/settlement.json) | rule | visibility, access, summary, owner | authority-scope, tenant-isolation |
 | [sync-safety](topics/effects-and-boundaries.json) | proposal | sync, external, idempotency, ai | lease-outcome |
 | [tenant-isolation](topics/resources-and-authorization.json) | rule | tenant, isolation | — |
