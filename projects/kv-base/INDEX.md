@@ -14,6 +14,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [business-function-boundary](topics/derivation-and-state.json) | rule | derivation, summaries | — |
 | [cache-choice](topics/decision-policy.json) | open | distributed, ram, cache, placement, scaling, cost | ram-budget, scheduler-placement, dynamic-placement, lane-capacity |
 | [challenge-limit](topics/review-evidence.json) | evidence | review, capacity, passkey, concurrency | verified-contact, external-passkeys |
+| [command-contract](topics/async-contract.json) | proposal | async, schema, authorization, automation, handlers, commands, state | guard-summary, handler-registry, transition-authority, lease-outcome |
 | [consistency-boundary](topics/architecture.json) | rule | vision, derived, atomic, convergence, strict, eventual | topological-settlement, ordered-validation, atomic-final-checks, eventual-dag, safe-activation, job-view |
 | [contract-review](topics/review-evidence.json) | evidence | review, evidence, tests, baseline, contracts | test-first, writer-parity, projection-rollout, worker-takeover, packed-parity, history-parity, challenge-limit |
 | [cursor-meaning](topics/settlement.json) | rule | queries, order, cursor, pagination | stable-sort, mutable-order, authority-scope |
@@ -37,12 +38,14 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [eventual-dag](topics/derivation-and-state.json) | rule | derivation, dag | independent-recompute, atomic-final-checks |
 | [exact-avl](topics/catalog-and-indexes.json) | fact | index, avl | foundations/ordered-indexes |
 | [execution-witnesses](topics/job-execution.json) | proposal | tests, async, recovery | test-first, handler-registry, lease-batch |
+| [expected-callback](topics/async-contract.json) | proposal | webhooks, payment, reconciliation, inbox, timeout, evidence | missing-webhooks, event-identity, work-progress, webhook-routing, lease-outcome |
 | [expiry-index](topics/job-execution.json) | proposal | async, lease, timeout | lease-batch |
 | [external-passkeys](topics/effects-and-boundaries.json) | decision | identity, passkeys | — |
 | [fact-model](topics/architecture.json) | rule | vision, schema, identity, permissions | prepared-catalog, declaration-binding, layout-parity, authority-scope, summary-visibility, cursor-meaning |
 | [fast-delta](topics/ram-estimates.json) | proposal | ram, drift, delta, revision, prediction | estimate-path, minimum-witness, drift-policy |
 | [feedback-open](topics/scheduling.json) | open | scheduling, feedback, determinism | — |
 | [feedback-policy](topics/scheduling.json) | proposal | scheduling, feedback, capacity | bounded-estimators, feedback-open |
+| [guard-summary](topics/async-contract.json) | proposal | state, summary, membership, automata, invariants, history, validation | summary-checks, recent-states, state-histories, decision-schema |
 | [handler-registry](topics/job-execution.json) | proposal | async, handler, registry, parked, recovery | resume-policy |
 | [handoff-gates](topics/verification.json) | proposal | gates, acceptance, deployment, review | acceptance, contract-review, distributed-checks, execution-witnesses |
 | [history-parity](topics/review-evidence.json) | evidence | review, transitions, history, integrity | state-histories, transition-authority |
@@ -79,6 +82,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [priority-open](topics/scheduling.json) | open | scheduling, priority, quota | priority-reservation |
 | [priority-reservation](topics/scheduling.json) | proposal | priority, reservation, quota | atomic-final-checks, lease-outcome |
 | [private-grant](topics/effects-and-boundaries.json) | proposal | sync, file, tokens, authorization | protected-authorization |
+| [projection-boundary](topics/async-contract.json) | proposal | contention, index, membership, scope, batch, quota, projection | job-view, write-cost, atomic-final-checks, priority-reservation |
 | [projection-rollout](topics/review-evidence.json) | evidence | review, installation, rebuild, aggregation | eventual-dag, independent-recompute |
 | [protected-authorization](topics/resources-and-authorization.json) | rule | authorization, privacy | — |
 | [protected-effects](topics/effects-and-boundaries.json) | rule | effects, security | — |
@@ -113,6 +117,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [stable-ranking](topics/feedback.json) | proposal | feedback, ranking, scheduler, starvation, time | scheduling-views, resource-signals |
 | [stable-sort](topics/identity-and-edges.json) | proposal | uuid, identity, ordering, timestamp | mutable-order |
 | [state-histories](topics/derivation-and-state.json) | rule | state, history | exact-avl |
+| [suffix-witness](topics/async-contract.json) | evidence | email, tests, history, summary, compression | guard-summary, independent-recompute |
 | [summary-checks](topics/job-summary.json) | proposal | authorization, transitions, state, history, validation | recent-states, priority-budget, transition-authority |
 | [summary-visibility](topics/settlement.json) | rule | visibility, access, summary, owner | authority-scope, tenant-isolation |
 | [sync-safety](topics/effects-and-boundaries.json) | proposal | sync, external, idempotency, ai | lease-outcome |
@@ -128,6 +133,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [warm-cache-witness](topics/distributed-scheduling.json) | evidence | ram, estimates, sqlite, distributed, staleness, tests | estimate-path, estimate-limits, refresh-signal |
 | [webhook-concurrency](topics/dispatch-and-delivery.json) | open | webhooks, workers, ordering, capacity, failover | delivery-witnesses, shared-claim, event-identity, independent-workers |
 | [webhook-routing](topics/dispatch-and-delivery.json) | proposal | webhooks, inbox, routing, schema, authentication | reactivity-services-webhooks, writer-context, inbox-baseline |
+| [work-progress](topics/async-contract.json) | proposal | async, scheduler, feedback, recovery, reconciliation, overload, progress | recovery-actions, lane-capacity, marker-scan, distributed-checks, eventual-dag |
 | [worker-takeover](topics/review-evidence.json) | evidence | review, stale, generation, reconciliation, audit | eventual-dag, distributed-checks |
 | [write-cost](topics/root-storage.json) | rule | complexity, contention, tenant, owner, avl | shared-multiorder, foundations/ordered-indexes |
 | [writer-context](topics/dispatch-and-delivery.json) | proposal | authorization, client, server, worker, webhooks, origin | transition-authority, protected-authorization |
