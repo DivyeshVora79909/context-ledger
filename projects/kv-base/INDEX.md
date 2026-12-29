@@ -14,6 +14,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [business-function-boundary](topics/derivation-and-state.json) | rule | derivation, summaries | — |
 | [cache-choice](topics/decision-policy.json) | open | distributed, ram, cache, placement, scaling, cost | ram-budget, scheduler-placement, dynamic-placement, lane-capacity |
 | [challenge-limit](topics/review-evidence.json) | evidence | review, capacity, passkey, concurrency | verified-contact, external-passkeys |
+| [claim-trial](topics/cache-trials.json) | evidence | tests, distributed, raft, workers, recovery, lease, webhooks | shared-claim, distributed-transactions, distributed-checks, lease-outcome |
 | [command-contract](topics/async-contract.json) | proposal | async, schema, authorization, automation, handlers, commands, state | guard-summary, handler-registry, transition-authority, lease-outcome |
 | [consistency-boundary](topics/architecture.json) | rule | vision, derived, atomic, convergence, strict, eventual | topological-settlement, ordered-validation, atomic-final-checks, eventual-dag, safe-activation, job-view |
 | [contract-review](topics/review-evidence.json) | evidence | review, evidence, tests, baseline, contracts | test-first, writer-parity, projection-rollout, worker-takeover, packed-parity, history-parity, challenge-limit |
@@ -22,11 +23,13 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [declaration-binding](topics/settlement.json) | rule | schema, participants, aliases, origin, slots | prepared-catalog, participant-role, unique-membership, reference-coverage |
 | [deferred-tools](topics/open-boundaries.json) | open | maintenance, scope, migration, tests, automation | test-first, eligibility-first |
 | [delivery-witnesses](topics/dispatch-and-delivery.json) | proposal | webhooks, ordering, coalescing, tests, retry | test-first, reactivity-services-webhooks |
+| [delta-trial](topics/cache-trials.json) | evidence | tests, kv, cache, concurrency, recovery, sqlite | durable-deltas, independent-recompute, work-progress |
 | [derived-tree](topics/root-storage.json) | fact | derived, roots, storage, keys | marker-layout, owner-example |
 | [distributed-checks](topics/distributed-scheduling.json) | proposal | tests, workers, distributed, recovery, latency | warm-cache-witness, shared-claim, execution-witnesses |
 | [distributed-transactions](topics/async-contract.json) | rule | distributed, transactions, kv, workers, storage, atomic | shared-claim, cache-choice, atomic-final-checks, scheduler-placement |
 | [drift-policy](topics/ram-estimates.json) | proposal | drift, ram, prediction, backlog | reconciler-baseline, scheduling-views |
 | [due-priority](topics/dispatch-and-delivery.json) | proposal | priority, queue, avl, scheduling, monoid | multi-index-policy, priority-reservation, eligibility-first |
+| [durable-deltas](topics/cache-trials.json) | proposal | cache, kv, ram, delta, dirty, statistics, reconciliation | cache-choice, fast-delta, merge-statistics, minimum-witness, safe-activation |
 | [durable-work](topics/architecture.json) | rule | vision, async, sync, jobs, effects, webhooks | job-record, transition-authority, async-sync-boundary, protected-effects, webhook-routing, event-identity |
 | [dynamic-placement](topics/distributed-scheduling.json) | proposal | distributed, scheduler, partition, rebalance, capacity, automation | scheduler-placement, lane-allocation, refresh-signal, shared-claim |
 | [edge-support](topics/identity-and-edges.json) | fact | dag, reachability, authorization, edges | protected-authorization |
@@ -43,6 +46,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [expiry-index](topics/job-execution.json) | proposal | async, lease, timeout | lease-batch |
 | [external-passkeys](topics/effects-and-boundaries.json) | decision | identity, passkeys | — |
 | [fact-model](topics/architecture.json) | rule | vision, schema, identity, permissions | prepared-catalog, declaration-binding, layout-parity, authority-scope, summary-visibility, cursor-meaning |
+| [fairness-trial](topics/cache-trials.json) | evidence | tests, fairness, reconciliation, progress, backlog | work-progress, stable-ranking, pressure-trial |
 | [fast-delta](topics/ram-estimates.json) | proposal | ram, drift, delta, revision, prediction | estimate-path, minimum-witness, drift-policy |
 | [feedback-open](topics/scheduling.json) | open | scheduling, feedback, determinism | — |
 | [feedback-policy](topics/scheduling.json) | proposal | scheduling, feedback, capacity | bounded-estimators, feedback-open |
@@ -79,6 +83,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [point-summary](topics/root-storage.json) | fact | roots, keys, complexity, contention, estimates | estimate-path, write-cost, marker-layout |
 | [policy-inputs](topics/decision-policy.json) | open | schema, scheduling, cpu, memory, time, constraints, defaults | resource-conditions, feedback-open, job-record, multi-index-policy |
 | [prepared-catalog](topics/catalog-and-indexes.json) | decision | catalog, declarations | — |
+| [pressure-trial](topics/cache-trials.json) | evidence | tests, overload, memory, backlog, admission, storage | ram-budget, lane-capacity, feedback-policy |
 | [priority-budget](topics/scheduling.json) | decision | scheduling, priority, quota, tenant, owner | priority-reservation, priority-open, recent-states |
 | [priority-open](topics/scheduling.json) | open | scheduling, priority, quota | priority-reservation |
 | [priority-reservation](topics/scheduling.json) | proposal | priority, reservation, quota | atomic-final-checks, lease-outcome |
