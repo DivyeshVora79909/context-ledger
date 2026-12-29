@@ -14,6 +14,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [business-function-boundary](topics/derivation-and-state.json) | rule | derivation, summaries | — |
 | [cache-choice](topics/decision-policy.json) | open | distributed, ram, cache, placement, scaling, cost | ram-budget, scheduler-placement, dynamic-placement, lane-capacity |
 | [challenge-limit](topics/review-evidence.json) | evidence | review, capacity, passkey, concurrency | verified-contact, external-passkeys |
+| [child-event-kind](topics/dispatch-and-delivery.json) | rule | state, history, normalization, membership, transitions | job-record, state-histories, guard-summary, command-contract |
 | [claim-trial](topics/cache-trials.json) | evidence | tests, distributed, raft, workers, recovery, lease, webhooks | shared-claim, distributed-transactions, distributed-checks, lease-outcome |
 | [command-contract](topics/async-contract.json) | proposal | async, schema, authorization, automation, handlers, commands, state | guard-summary, handler-registry, transition-authority, lease-outcome |
 | [consistency-boundary](topics/architecture.json) | rule | vision, derived, atomic, convergence, strict, eventual | topological-settlement, ordered-validation, atomic-final-checks, eventual-dag, safe-activation, job-view |
@@ -145,5 +146,5 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [work-progress](topics/async-contract.json) | proposal | async, scheduler, feedback, recovery, reconciliation, overload, progress | recovery-actions, lane-capacity, marker-scan, distributed-checks, eventual-dag |
 | [worker-takeover](topics/review-evidence.json) | evidence | review, stale, generation, reconciliation, audit | eventual-dag, distributed-checks |
 | [write-cost](topics/root-storage.json) | rule | complexity, contention, tenant, owner, avl | shared-multiorder, foundations/ordered-indexes |
-| [writer-context](topics/dispatch-and-delivery.json) | proposal | authorization, client, server, worker, webhooks, origin | transition-authority, protected-authorization |
+| [writer-context](topics/dispatch-and-delivery.json) | proposal | authorization, client, server, worker, webhooks, origin, normalization | transition-authority, protected-authorization, transition-once |
 | [writer-parity](topics/review-evidence.json) | evidence | review, writers, validation, transactional | atomic-final-checks, independent-recompute |
