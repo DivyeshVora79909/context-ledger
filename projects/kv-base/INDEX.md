@@ -109,10 +109,12 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [replay-decision](topics/feedback.json) | proposal | feedback, replay, determinism, cost, cpu | feedback-open, eligibility-first, stable-ranking |
 | [request-identity](topics/async-contract.json) | proposal | hooks, activation, idempotency, triggers, timers, async, registry | transition-once, work-progress, event-identity, handler-registry, lease-outcome |
 | [resource-conditions](topics/scheduling.json) | rule | scheduling, constraints, cpu, memory | feedback-policy |
+| [resource-event-set](topics/async-contract.json) | rule | async, resources, membership, history, transitions | child-event-kind, command-contract, transition-once |
 | [resource-signals](topics/feedback.json) | proposal | cpu, memory, capacity, normalization | eligibility-first, feedback-open |
 | [resume-policy](topics/job-execution.json) | open | handler, retry, parked, recovery | lease-outcome |
 | [review-handoff](topics/verification.json) | decision | workflow, review | test-first, general/delegation, branch-suite, contract-review |
 | [review-risks](topics/verification.json) | evidence | verification, storage, audit | — |
+| [rule-dependencies](topics/async-contract.json) | proposal | schema, dependencies, compiler, validation, summary, automation | prepared-catalog, tracked-dependency, topological-settlement, command-contract, guard-summary, atomic-final-checks |
 | [safe-activation](topics/settlement.json) | rule | generation, maintenance, rebuild, validation, activation | projection-rollout, worker-takeover, independent-recompute |
 | [scheduler-baseline](topics/scheduling.json) | fact | scheduling, implementation, feedback | eligibility-first |
 | [scheduler-placement](topics/distributed-scheduling.json) | proposal | distributed, workers, ram, scheduler, placement, lease | shared-claim, ranking-coverage, feedback-policy |
