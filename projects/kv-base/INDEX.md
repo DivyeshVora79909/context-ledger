@@ -68,6 +68,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [layout-parity](topics/settlement.json) | rule | layout, keys, packing, migration, integrity | packed-parity, exact-avl, shared-multiorder, mutable-order |
 | [lease-batch](topics/job-execution.json) | proposal | async, lease, workers, dispatch | eligibility-first, lease-outcome |
 | [lease-outcome](topics/job-execution.json) | proposal | async, lease, retry, fencing, provider | protected-effects, expiry-index |
+| [level-prediction](topics/derivation-and-state.json) | proposal | prediction, ram, levels, freshness, delta, reconciliation | recursive-refresh, fast-delta, drift-policy, refresh-signal, decision-schema |
 | [marker-layout](topics/root-storage.json) | fact | dirty, keys, markers, shards | marker-scan |
 | [marker-scan](topics/root-storage.json) | fact | dirty, range, scan, coalescing | reconciler-baseline |
 | [measured-work](topics/resources-and-authorization.json) | rule | scaling, metrics | — |
@@ -103,9 +104,11 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [record-identity](topics/identity-and-edges.json) | fact | keys, uuid, storage, identity | stable-sort |
 | [recovery-actions](topics/decision-policy.json) | proposal | async, webhooks, reconciliation, handlers, timeout, recovery | decision-schema, handler-registry, lease-outcome, webhook-routing, lane-capacity |
 | [recovery-trace](topics/server-trials.json) | evidence | tests, webhooks, reconciliation, lease, recovery, idempotency | expected-callback, request-identity, lease-outcome, durable-deltas |
+| [recursive-refresh](topics/derivation-and-state.json) | decision | layers, tenant, subscription, dirty, reconciliation, state, eventual | eventual-dag, refresh-signal, guard-summary, work-progress, scheduler-placement |
 | [reference-checks](topics/catalog-and-indexes.json) | rule | references, transactions | — |
 | [reference-coverage](topics/settlement.json) | rule | references, reverse, origin, coverage | reference-checks, sparse-pairs |
 | [refresh-signal](topics/distributed-scheduling.json) | proposal | ram, invalidation, reconciliation, version, recovery | marker-scan, estimate-path, scheduler-placement |
+| [repair-interleavings](topics/derivation-and-state.json) | evidence | tests, layers, concurrency, revision, ordering, dirty | recursive-refresh, eventual-dag, independent-recompute, worker-takeover |
 | [replay-decision](topics/feedback.json) | proposal | feedback, replay, determinism, cost, cpu | feedback-open, eligibility-first, stable-ranking |
 | [request-identity](topics/async-contract.json) | proposal | hooks, activation, idempotency, triggers, timers, async, registry | transition-once, work-progress, event-identity, handler-registry, lease-outcome |
 | [resource-conditions](topics/scheduling.json) | rule | scheduling, constraints, cpu, memory | feedback-policy |
@@ -133,7 +136,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [suffix-witness](topics/async-contract.json) | evidence | email, tests, history, summary, compression | guard-summary, independent-recompute |
 | [summary-batch-trial](topics/derivation-and-state.json) | evidence | tests, batch, sharding, summary, layers, delta | summary-storage, delta-trial |
 | [summary-checks](topics/job-summary.json) | proposal | authorization, transitions, state, history, validation | recent-states, priority-budget, transition-authority |
-| [summary-storage](topics/derivation-and-state.json) | proposal | layers, summary, contention, sharding, prediction, indexes, eventual | eventual-dag, durable-deltas, projection-boundary, decision-schema, merge-statistics, write-cost |
+| [summary-storage](topics/derivation-and-state.json) | proposal | layers, summary, contention, sharding, prediction, indexes, eventual | eventual-dag, durable-deltas, projection-boundary, decision-schema, merge-statistics, write-cost, recursive-refresh |
 | [summary-visibility](topics/settlement.json) | rule | visibility, access, summary, owner | authority-scope, tenant-isolation |
 | [sync-safety](topics/effects-and-boundaries.json) | proposal | sync, external, idempotency, ai | lease-outcome |
 | [tenant-isolation](topics/resources-and-authorization.json) | rule | tenant, isolation | — |
