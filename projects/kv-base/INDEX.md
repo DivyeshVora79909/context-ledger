@@ -5,7 +5,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | ID | Kind | Tags | Related IDs |
 | --- | --- | --- | --- |
 | [acceptance](topics/verification.json) | rule | tests, performance, storage | test-first, measured-work |
-| [active-planner](topics/distributed-scheduling.json) | proposal | scheduler, planner, placement, failover, capacity, lease | scheduler-placement, runtime-prediction, shared-claim, independent-workers, distributed-checks |
+| [active-planner](topics/distributed-scheduling.json) | proposal | scheduler, planner, placement, failover, capacity, lease | independent-workers, scheduler-placement, runtime-prediction, shared-claim, distributed-checks |
 | [async-sync-boundary](topics/effects-and-boundaries.json) | decision | sync, async, transactions | sync-safety, protected-effects |
 | [atomic-final-checks](topics/derivation-and-state.json) | rule | transactions, validation | — |
 | [authority-scope](topics/settlement.json) | rule | authority, permissions, dag, transfer, tenant | protected-authorization, edge-support, writer-context |
@@ -35,7 +35,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [due-priority](topics/dispatch-and-delivery.json) | proposal | priority, queue, avl, scheduling, monoid | multi-index-policy, priority-reservation, eligibility-first |
 | [durable-deltas](topics/cache-trials.json) | proposal | cache, kv, ram, delta, dirty, statistics, reconciliation | cache-choice, fast-delta, merge-statistics, minimum-witness, safe-activation |
 | [durable-work](topics/architecture.json) | rule | vision, async, sync, jobs, effects, webhooks | job-record, transition-authority, async-sync-boundary, protected-effects, webhook-routing, event-identity |
-| [dynamic-placement](topics/distributed-scheduling.json) | proposal | distributed, scheduler, partition, rebalance, capacity, automation | scheduler-placement, lane-allocation, refresh-signal, shared-claim |
+| [dynamic-placement](topics/distributed-scheduling.json) | proposal | distributed, scheduler, partition, rebalance, capacity, automation | independent-workers, scheduler-placement, lane-allocation, refresh-signal, shared-claim |
 | [edge-support](topics/identity-and-edges.json) | fact | dag, reachability, authorization, edges | protected-authorization |
 | [eligibility-first](topics/scheduling.json) | rule | scheduling, constraints, priority | resource-conditions, priority-budget |
 | [engine-independent](topics/catalog-and-indexes.json) | rule | architecture, storage | — |
@@ -45,6 +45,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [event-identity](topics/dispatch-and-delivery.json) | proposal | webhooks, idempotency, deduplication, correlation, identity | delivery-witnesses, atomic-final-checks |
 | [eventual-dag](topics/derivation-and-state.json) | rule | derivation, dag | independent-recompute, atomic-final-checks |
 | [exact-avl](topics/catalog-and-indexes.json) | fact | index, avl | foundations/ordered-indexes |
+| [execution-start](topics/verification.json) | proposal | execution, implementation, handoff, baseline, acceptance | review-handoff, acceptance, writer-parity, projection-rollout, worker-takeover, packed-parity, history-parity, challenge-limit, independent-workers |
 | [execution-witnesses](topics/job-execution.json) | proposal | tests, async, recovery | test-first, handler-registry, lease-batch |
 | [expected-callback](topics/async-contract.json) | proposal | webhooks, payment, reconciliation, inbox, timeout, evidence | missing-webhooks, event-identity, work-progress, webhook-routing, lease-outcome |
 | [expiry-index](topics/job-execution.json) | proposal | async, lease, timeout | lease-batch |
@@ -58,10 +59,10 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [handler-registry](topics/job-execution.json) | proposal | async, handler, registry, parked, recovery | resume-policy |
 | [handoff-gates](topics/verification.json) | proposal | gates, acceptance, deployment, review | acceptance, contract-review, distributed-checks, execution-witnesses |
 | [history-parity](topics/review-evidence.json) | evidence | review, transitions, history, integrity | state-histories, transition-authority |
-| [host-report](topics/distributed-scheduling.json) | proposal | workers, reports, capacity, prediction, reconciliation, placement | active-planner, refresh-signal, decision-schema, feedback-policy, level-prediction |
+| [host-report](topics/distributed-scheduling.json) | proposal | workers, reports, capacity, prediction, reconciliation, placement | independent-workers, refresh-signal, decision-schema, feedback-policy, level-prediction, server-presence |
 | [inbox-baseline](topics/dispatch-and-delivery.json) | fact | webhooks, provider, headers, inbox, transaction | event-identity, lease-outcome |
 | [independent-recompute](topics/derivation-and-state.json) | rule | recompute, audit | — |
-| [independent-workers](topics/distributed-scheduling.json) | decision | workers, distributed, scheduler, contention | multi-index-policy, lane-allocation, shared-claim |
+| [independent-workers](topics/distributed-scheduling.json) | decision | workers, distributed, scheduler, contention, decentralized, dragonfly | multi-index-policy, lane-allocation, shared-claim, cache-choice, server-presence, work-progress |
 | [job-record](topics/job-summary.json) | decision | async, jobs, state, timeline | state-histories, job-view |
 | [job-view](topics/job-summary.json) | proposal | async, join, projection, owner, tenant | multi-child-policy, single-parent-limit, atomic-final-checks |
 | [join-witnesses](topics/verification.json) | proposal | tests, join, quota | job-view, test-first |
@@ -107,7 +108,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [record-identity](topics/identity-and-edges.json) | fact | keys, uuid, storage, identity | stable-sort |
 | [recovery-actions](topics/decision-policy.json) | proposal | async, webhooks, reconciliation, handlers, timeout, recovery | decision-schema, handler-registry, lease-outcome, webhook-routing, lane-capacity |
 | [recovery-trace](topics/server-trials.json) | evidence | tests, webhooks, reconciliation, lease, recovery, idempotency | expected-callback, request-identity, lease-outcome, durable-deltas |
-| [recursive-refresh](topics/derivation-and-state.json) | decision | layers, tenant, subscription, dirty, reconciliation, state, eventual | eventual-dag, refresh-signal, guard-summary, work-progress, scheduler-placement |
+| [recursive-refresh](topics/derivation-and-state.json) | decision | layers, tenant, subscription, dirty, reconciliation, state, eventual | eventual-dag, refresh-signal, guard-summary, work-progress, scheduler-placement, cache-choice |
 | [reference-checks](topics/catalog-and-indexes.json) | rule | references, transactions | — |
 | [reference-coverage](topics/settlement.json) | rule | references, reverse, origin, coverage | reference-checks, sparse-pairs |
 | [refresh-signal](topics/distributed-scheduling.json) | proposal | ram, invalidation, reconciliation, version, recovery | marker-scan, estimate-path, scheduler-placement |
@@ -118,13 +119,13 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [resource-event-set](topics/async-contract.json) | rule | async, resources, membership, history, transitions | child-event-kind, command-contract, transition-once |
 | [resource-signals](topics/feedback.json) | proposal | cpu, memory, capacity, normalization | eligibility-first, feedback-open |
 | [resume-policy](topics/job-execution.json) | open | handler, retry, parked, recovery | lease-outcome |
-| [review-handoff](topics/verification.json) | decision | workflow, review | test-first, general/delegation, branch-suite, contract-review |
+| [review-handoff](topics/verification.json) | decision | workflow, review, execution, handoff, tests | test-first, general/delegation, branch-suite, contract-review, handoff-gates |
 | [review-risks](topics/verification.json) | evidence | verification, storage, audit | — |
 | [rule-dependencies](topics/async-contract.json) | proposal | schema, dependencies, compiler, validation, summary, automation | prepared-catalog, tracked-dependency, topological-settlement, command-contract, guard-summary, atomic-final-checks |
 | [runtime-prediction](topics/decision-policy.json) | proposal | kv, cache, prediction, ram, batch, subscription, contention | cache-choice, level-prediction, refresh-signal, durable-deltas, shared-claim |
 | [safe-activation](topics/settlement.json) | rule | generation, maintenance, rebuild, validation, activation | projection-rollout, worker-takeover, independent-recompute |
 | [scheduler-baseline](topics/scheduling.json) | fact | scheduling, implementation, feedback | eligibility-first |
-| [scheduler-placement](topics/distributed-scheduling.json) | proposal | distributed, workers, ram, scheduler, placement, lease | shared-claim, ranking-coverage, feedback-policy |
+| [scheduler-placement](topics/distributed-scheduling.json) | proposal | distributed, workers, ram, scheduler, placement, lease | independent-workers, shared-claim, ranking-coverage, feedback-policy, host-report |
 | [scheduling-control](topics/architecture.json) | decision | vision, ranking, scheduling, feedback, distributed | multi-index-policy, lane-allocation, bounded-estimators, dynamic-placement, priority-budget, shared-claim |
 | [scheduling-views](topics/feedback.json) | proposal | scheduler, ranking, feedback, ram | feedback-policy, priority-open, resource-conditions |
 | [server-presence](topics/decision-policy.json) | decision | distributed, workers, dragonfly, telemetry, capacity, javascript | host-report, lane-allocation, shared-claim, feedback-policy |
@@ -136,7 +137,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [sparse-pairs](topics/identity-and-edges.json) | proposal | edges, many-to-many, warehouse, product | unique-membership, reference-checks |
 | [stable-ranking](topics/feedback.json) | proposal | feedback, ranking, scheduler, starvation, time | scheduling-views, resource-signals |
 | [stable-sort](topics/identity-and-edges.json) | proposal | uuid, identity, ordering, timestamp | mutable-order |
-| [state-histories](topics/derivation-and-state.json) | rule | state, history | exact-avl |
+| [state-histories](topics/derivation-and-state.json) | rule | state, history | exact-avl, child-event-kind, resource-event-set, guard-summary, history-parity |
 | [statistics-first](topics/async-contract.json) | proposal | statistics, feedback, signals, model, training, prediction | model-choice, multi-index-policy, work-progress, joint-eligibility |
 | [suffix-witness](topics/async-contract.json) | evidence | email, tests, history, summary, compression | guard-summary, independent-recompute |
 | [summary-batch-trial](topics/derivation-and-state.json) | evidence | tests, batch, sharding, summary, layers, delta | summary-storage, delta-trial |
