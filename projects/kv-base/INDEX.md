@@ -118,6 +118,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [review-handoff](topics/verification.json) | decision | workflow, review | test-first, general/delegation, branch-suite, contract-review |
 | [review-risks](topics/verification.json) | evidence | verification, storage, audit | — |
 | [rule-dependencies](topics/async-contract.json) | proposal | schema, dependencies, compiler, validation, summary, automation | prepared-catalog, tracked-dependency, topological-settlement, command-contract, guard-summary, atomic-final-checks |
+| [runtime-prediction](topics/decision-policy.json) | proposal | kv, cache, prediction, ram, batch, subscription, contention | cache-choice, level-prediction, refresh-signal, durable-deltas, shared-claim |
 | [safe-activation](topics/settlement.json) | rule | generation, maintenance, rebuild, validation, activation | projection-rollout, worker-takeover, independent-recompute |
 | [scheduler-baseline](topics/scheduling.json) | fact | scheduling, implementation, feedback | eligibility-first |
 | [scheduler-placement](topics/distributed-scheduling.json) | proposal | distributed, workers, ram, scheduler, placement, lease | shared-claim, ranking-coverage, feedback-policy |
