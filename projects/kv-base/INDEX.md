@@ -13,7 +13,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [bounded-estimators](topics/resources-and-authorization.json) | rule | memory, capacity | — |
 | [branch-suite](topics/verification.json) | evidence | review, tests, baseline, verification | contract-review, review-risks |
 | [business-function-boundary](topics/derivation-and-state.json) | rule | derivation, summaries | — |
-| [cache-choice](topics/decision-policy.json) | open | distributed, ram, cache, placement, scaling, cost | ram-budget, scheduler-placement, dynamic-placement, lane-capacity |
+| [cache-choice](topics/decision-policy.json) | decision | dragonfly, distributed, ram, cache, placement, scaling, cost | ram-budget, scheduler-placement, dynamic-placement, lane-capacity, dragonfly-scope, server-presence |
 | [candidate-sweep](topics/server-trials.json) | evidence | tests, fairness, workers, priority, scheduler, memory | stable-ranking, fairness-trial, ranking-coverage |
 | [challenge-limit](topics/review-evidence.json) | evidence | review, capacity, passkey, concurrency | verified-contact, external-passkeys |
 | [child-event-kind](topics/dispatch-and-delivery.json) | rule | state, history, normalization, membership, transitions | job-record, state-histories, guard-summary, command-contract |
@@ -127,6 +127,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [scheduler-placement](topics/distributed-scheduling.json) | proposal | distributed, workers, ram, scheduler, placement, lease | shared-claim, ranking-coverage, feedback-policy |
 | [scheduling-control](topics/architecture.json) | decision | vision, ranking, scheduling, feedback, distributed | multi-index-policy, lane-allocation, bounded-estimators, dynamic-placement, priority-budget, shared-claim |
 | [scheduling-views](topics/feedback.json) | proposal | scheduler, ranking, feedback, ram | feedback-policy, priority-open, resource-conditions |
+| [server-presence](topics/decision-policy.json) | decision | distributed, workers, dragonfly, telemetry, capacity, javascript | host-report, lane-allocation, shared-claim, feedback-policy |
 | [shadow-input](topics/catalog-and-indexes.json) | proposal | projection, shadow, computed, fields | business-function-boundary |
 | [shared-claim](topics/dispatch-and-delivery.json) | proposal | workers, conflict, lease, distributed, quota, dispatch | lease-batch, lease-outcome, priority-reservation, execution-witnesses |
 | [shared-events](topics/job-summary.json) | proposal | polymorphic, state, permissions | transition-authority, reference-checks |
