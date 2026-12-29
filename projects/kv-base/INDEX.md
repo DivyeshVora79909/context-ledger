@@ -5,6 +5,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | ID | Kind | Tags | Related IDs |
 | --- | --- | --- | --- |
 | [acceptance](topics/verification.json) | rule | tests, performance, storage | test-first, measured-work |
+| [active-planner](topics/distributed-scheduling.json) | proposal | scheduler, planner, placement, failover, capacity, lease | scheduler-placement, runtime-prediction, shared-claim, independent-workers, distributed-checks |
 | [async-sync-boundary](topics/effects-and-boundaries.json) | decision | sync, async, transactions | sync-safety, protected-effects |
 | [atomic-final-checks](topics/derivation-and-state.json) | rule | transactions, validation | — |
 | [authority-scope](topics/settlement.json) | rule | authority, permissions, dag, transfer, tenant | protected-authorization, edge-support, writer-context |
@@ -56,6 +57,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [handler-registry](topics/job-execution.json) | proposal | async, handler, registry, parked, recovery | resume-policy |
 | [handoff-gates](topics/verification.json) | proposal | gates, acceptance, deployment, review | acceptance, contract-review, distributed-checks, execution-witnesses |
 | [history-parity](topics/review-evidence.json) | evidence | review, transitions, history, integrity | state-histories, transition-authority |
+| [host-report](topics/distributed-scheduling.json) | proposal | workers, reports, capacity, prediction, reconciliation, placement | active-planner, refresh-signal, decision-schema, feedback-policy, level-prediction |
 | [inbox-baseline](topics/dispatch-and-delivery.json) | fact | webhooks, provider, headers, inbox, transaction | event-identity, lease-outcome |
 | [independent-recompute](topics/derivation-and-state.json) | rule | recompute, audit | — |
 | [independent-workers](topics/distributed-scheduling.json) | decision | workers, distributed, scheduler, contention | multi-index-policy, lane-allocation, shared-claim |
