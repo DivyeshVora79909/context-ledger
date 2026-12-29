@@ -13,6 +13,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [branch-suite](topics/verification.json) | evidence | review, tests, baseline, verification | contract-review, review-risks |
 | [business-function-boundary](topics/derivation-and-state.json) | rule | derivation, summaries | — |
 | [cache-choice](topics/decision-policy.json) | open | distributed, ram, cache, placement, scaling, cost | ram-budget, scheduler-placement, dynamic-placement, lane-capacity |
+| [candidate-sweep](topics/server-trials.json) | evidence | tests, fairness, workers, priority, scheduler, memory | stable-ranking, fairness-trial, ranking-coverage |
 | [challenge-limit](topics/review-evidence.json) | evidence | review, capacity, passkey, concurrency | verified-contact, external-passkeys |
 | [child-event-kind](topics/dispatch-and-delivery.json) | rule | state, history, normalization, membership, transitions | job-record, state-histories, guard-summary, command-contract |
 | [claim-trial](topics/cache-trials.json) | evidence | tests, distributed, raft, workers, recovery, lease, webhooks | shared-claim, distributed-transactions, distributed-checks, lease-outcome |
@@ -101,6 +102,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [reconciler-baseline](topics/feedback.json) | fact | feedback, reconciliation, drift, controller | estimate-path |
 | [record-identity](topics/identity-and-edges.json) | fact | keys, uuid, storage, identity | stable-sort |
 | [recovery-actions](topics/decision-policy.json) | proposal | async, webhooks, reconciliation, handlers, timeout, recovery | decision-schema, handler-registry, lease-outcome, webhook-routing, lane-capacity |
+| [recovery-trace](topics/server-trials.json) | evidence | tests, webhooks, reconciliation, lease, recovery, idempotency | expected-callback, request-identity, lease-outcome, durable-deltas |
 | [reference-checks](topics/catalog-and-indexes.json) | rule | references, transactions | — |
 | [reference-coverage](topics/settlement.json) | rule | references, reverse, origin, coverage | reference-checks, sparse-pairs |
 | [refresh-signal](topics/distributed-scheduling.json) | proposal | ram, invalidation, reconciliation, version, recovery | marker-scan, estimate-path, scheduler-placement |
@@ -136,6 +138,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [tracked-dependency](topics/settlement.json) | rule | range, reactivity, dependency, reverse, empty | business-function-boundary, foundations/interval-stabbing |
 | [transition-authority](topics/job-summary.json) | rule | authorization, state, owner, tenant | protected-authorization |
 | [transition-once](topics/async-contract.json) | rule | handlers, transitions, dry, automation, authorization | command-contract, transition-authority, atomic-final-checks |
+| [typed-event-trial](topics/server-trials.json) | evidence | tests, history, membership, authorization, commands, state | child-event-kind, transition-once, command-contract, writer-context |
 | [unique-membership](topics/catalog-and-indexes.json) | rule | index, membership | exact-avl |
 | [verified-contact](topics/effects-and-boundaries.json) | proposal | identity, contact | — |
 | [vision](topics/architecture.json) | rule | vision, architecture, overview, intent | fact-model, consistency-boundary, durable-work, scheduling-control |
