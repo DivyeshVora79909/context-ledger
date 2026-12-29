@@ -30,6 +30,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [derived-tree](topics/root-storage.json) | fact | derived, roots, storage, keys | marker-layout, owner-example |
 | [distributed-checks](topics/distributed-scheduling.json) | proposal | tests, workers, distributed, recovery, latency | warm-cache-witness, shared-claim, execution-witnesses |
 | [distributed-transactions](topics/async-contract.json) | rule | distributed, transactions, kv, workers, storage, atomic | shared-claim, cache-choice, atomic-final-checks, scheduler-placement |
+| [dragonfly-scope](topics/cache-trials.json) | fact | dragonfly, cache, prediction, contention, replication | cache-choice, runtime-prediction, host-report |
 | [drift-policy](topics/ram-estimates.json) | proposal | drift, ram, prediction, backlog | reconciler-baseline, scheduling-views |
 | [due-priority](topics/dispatch-and-delivery.json) | proposal | priority, queue, avl, scheduling, monoid | multi-index-policy, priority-reservation, eligibility-first |
 | [durable-deltas](topics/cache-trials.json) | proposal | cache, kv, ram, delta, dirty, statistics, reconciliation | cache-choice, fast-delta, merge-statistics, minimum-witness, safe-activation |
