@@ -1,6 +1,6 @@
 # Async work from a single declaration
 
-Design proposal, 29 December 2026. [Six short records](../topics/async-contract.json) give the assumptions and a bounded experiment. The examples below specify intended behavior. No production implementation is asserted.
+Design proposal, 29 December 2026. [The linked records](../topics/async-contract.json) give the assumptions and a bounded experiment. The examples below specify intended behavior. No production implementation is asserted.
 
 ## Start with what must remain distinguishable
 
@@ -50,6 +50,37 @@ effect    none
 ```
 
 Changing a business policy changes this declaration. Adding a new provider usually changes the adapter and evidence mapping. A strict requirement must never be weakened by a host preference. If conditions conflict, reject an impossible request or defer an admissible one until satisfied. Server override applies only to fields declared overridable.
+
+## How an email handler runs
+
+The request identifies the work. The guard decides when it is legal. A wakeup only prompts another look. A condition that stays true must never repeatedly send the same message.
+
+The proposed binding below reuses the shared lifecycle for external effects.
+
+```text
+bind       Email.Send.v1
+request    SendRequested
+identity   tenant + emailId + sendRequestId
+require    approvedCurrentContent AND !paused AND !cancelled
+earliest   scheduledAt
+perform    mail.send
+observe    mail.lookup
+onAccept   recordProviderAcceptance
+onRefusal  recordDefinitiveRefusal
+```
+
+At activation, resolve typed handler references and compile the guard into a candidate filter and an authoritative check from the same expression. Infer dependencies from declared fields. For opaque functions require declared inputs or track conservatively. Verify an outcome mapping for each supported result. The shared lifecycle handles leases, start proofs, uncertain outcomes and recovery. A provider with no safe lookup or replay path needs an explicit escalation route.
+
+| Trigger | Automatic behavior |
+| --- | --- |
+| Request commits | Persist the request and its discovery entry atomically. A duplicate request with different intent is rejected. |
+| Approval changes or a pause lifts | Reevaluate the existing request. Refresh its position only if relevant fields changed. |
+| Scheduled time arrives or capacity returns | Reconsider due requests even if no database row changed. |
+| Worker takes work | Check current facts, quota and claim in a protected transaction. Persist the exact payload or an immutable reference and start proof before calling the adapter. |
+| Result returns | The runtime invokes the matching transition under the current claim. Repeated evidence cannot repeat the business effect. Unknown outcomes schedule investigation. |
+| Host restarts or handler version changes | Rediscover unfinished work. Retain operation identity and require a compatible handler. A requested resend gets a new identity. |
+
+A direct call can replace a message broker when the committed request is discoverable independently. Treat optional after-commit hooks as latency optimizations. Persist any mandatory follow-up together with its cause.
 
 ## Which index pays for a change?
 

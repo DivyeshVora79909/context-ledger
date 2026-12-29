@@ -24,6 +24,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [delivery-witnesses](topics/dispatch-and-delivery.json) | proposal | webhooks, ordering, coalescing, tests, retry | test-first, reactivity-services-webhooks |
 | [derived-tree](topics/root-storage.json) | fact | derived, roots, storage, keys | marker-layout, owner-example |
 | [distributed-checks](topics/distributed-scheduling.json) | proposal | tests, workers, distributed, recovery, latency | warm-cache-witness, shared-claim, execution-witnesses |
+| [distributed-transactions](topics/async-contract.json) | rule | distributed, transactions, kv, workers, storage, atomic | shared-claim, cache-choice, atomic-final-checks, scheduler-placement |
 | [drift-policy](topics/ram-estimates.json) | proposal | drift, ram, prediction, backlog | reconciler-baseline, scheduling-views |
 | [due-priority](topics/dispatch-and-delivery.json) | proposal | priority, queue, avl, scheduling, monoid | multi-index-policy, priority-reservation, eligibility-first |
 | [durable-work](topics/architecture.json) | rule | vision, async, sync, jobs, effects, webhooks | job-record, transition-authority, async-sync-boundary, protected-effects, webhook-routing, event-identity |
@@ -98,6 +99,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [reference-coverage](topics/settlement.json) | rule | references, reverse, origin, coverage | reference-checks, sparse-pairs |
 | [refresh-signal](topics/distributed-scheduling.json) | proposal | ram, invalidation, reconciliation, version, recovery | marker-scan, estimate-path, scheduler-placement |
 | [replay-decision](topics/feedback.json) | proposal | feedback, replay, determinism, cost, cpu | feedback-open, eligibility-first, stable-ranking |
+| [request-identity](topics/async-contract.json) | proposal | hooks, activation, idempotency, triggers, timers, async, registry | transition-once, work-progress, event-identity, handler-registry, lease-outcome |
 | [resource-conditions](topics/scheduling.json) | rule | scheduling, constraints, cpu, memory | feedback-policy |
 | [resource-signals](topics/feedback.json) | proposal | cpu, memory, capacity, normalization | eligibility-first, feedback-open |
 | [resume-policy](topics/job-execution.json) | open | handler, retry, parked, recovery | lease-outcome |
@@ -117,6 +119,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [stable-ranking](topics/feedback.json) | proposal | feedback, ranking, scheduler, starvation, time | scheduling-views, resource-signals |
 | [stable-sort](topics/identity-and-edges.json) | proposal | uuid, identity, ordering, timestamp | mutable-order |
 | [state-histories](topics/derivation-and-state.json) | rule | state, history | exact-avl |
+| [statistics-first](topics/async-contract.json) | proposal | statistics, feedback, signals, model, training, prediction | model-choice, multi-index-policy, work-progress, joint-eligibility |
 | [suffix-witness](topics/async-contract.json) | evidence | email, tests, history, summary, compression | guard-summary, independent-recompute |
 | [summary-checks](topics/job-summary.json) | proposal | authorization, transitions, state, history, validation | recent-states, priority-budget, transition-authority |
 | [summary-visibility](topics/settlement.json) | rule | visibility, access, summary, owner | authority-scope, tenant-isolation |
@@ -126,6 +129,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [topological-settlement](topics/settlement.json) | rule | dag, reactivity, settlement, propagation, bulk | tracked-dependency, atomic-final-checks, business-function-boundary |
 | [tracked-dependency](topics/settlement.json) | rule | range, reactivity, dependency, reverse, empty | business-function-boundary, foundations/interval-stabbing |
 | [transition-authority](topics/job-summary.json) | rule | authorization, state, owner, tenant | protected-authorization |
+| [transition-once](topics/async-contract.json) | rule | handlers, transitions, dry, automation, authorization | command-contract, transition-authority, atomic-final-checks |
 | [unique-membership](topics/catalog-and-indexes.json) | rule | index, membership | exact-avl |
 | [verified-contact](topics/effects-and-boundaries.json) | proposal | identity, contact | — |
 | [vision](topics/architecture.json) | rule | vision, architecture, overview, intent | fact-model, consistency-boundary, durable-work, scheduling-control |
