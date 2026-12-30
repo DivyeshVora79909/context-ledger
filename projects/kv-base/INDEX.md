@@ -14,6 +14,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [branch-suite](topics/verification.json) | evidence | review, tests, baseline, verification | contract-review, review-risks |
 | [business-function-boundary](topics/derivation-and-state.json) | rule | derivation, summaries | — |
 | [cache-choice](topics/decision-policy.json) | decision | dragonfly, distributed, ram, cache, placement, scaling, cost | ram-budget, scheduler-placement, dynamic-placement, lane-capacity, dragonfly-scope, server-presence |
+| [cache-fanout](topics/verification.json) | evidence | review, dragonfly, scheduler, performance, projection | cache-choice, release-verification, multi-child-policy, independent-workers |
 | [candidate-sweep](topics/server-trials.json) | evidence | tests, fairness, workers, priority, scheduler, memory | stable-ranking, fairness-trial, ranking-coverage |
 | [challenge-limit](topics/review-evidence.json) | evidence | review, capacity, passkey, concurrency | verified-contact, external-passkeys |
 | [child-event-kind](topics/dispatch-and-delivery.json) | rule | state, history, normalization, membership, transitions | job-record, state-histories, guard-summary, command-contract |
@@ -45,7 +46,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [event-identity](topics/dispatch-and-delivery.json) | proposal | webhooks, idempotency, deduplication, correlation, identity | delivery-witnesses, atomic-final-checks |
 | [eventual-dag](topics/derivation-and-state.json) | rule | derivation, dag | independent-recompute, atomic-final-checks |
 | [exact-avl](topics/catalog-and-indexes.json) | fact | index, avl | foundations/ordered-indexes |
-| [execution-start](topics/verification.json) | proposal | execution, implementation, handoff, baseline, acceptance | review-handoff, acceptance, writer-parity, projection-rollout, worker-takeover, packed-parity, history-parity, challenge-limit, independent-workers |
+| [execution-start](topics/verification.json) | evidence | execution, implementation, handoff, baseline, acceptance | review-handoff, acceptance, writer-parity, projection-rollout, worker-takeover, packed-parity, history-parity, challenge-limit, independent-workers, release-verification, cache-fanout |
 | [execution-witnesses](topics/job-execution.json) | proposal | tests, async, recovery | test-first, handler-registry, lease-batch |
 | [expected-callback](topics/async-contract.json) | proposal | webhooks, payment, reconciliation, inbox, timeout, evidence | missing-webhooks, event-identity, work-progress, webhook-routing, lease-outcome |
 | [expiry-index](topics/job-execution.json) | proposal | async, lease, timeout | lease-batch |
@@ -112,6 +113,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [reference-checks](topics/catalog-and-indexes.json) | rule | references, transactions | — |
 | [reference-coverage](topics/settlement.json) | rule | references, reverse, origin, coverage | reference-checks, sparse-pairs |
 | [refresh-signal](topics/distributed-scheduling.json) | proposal | ram, invalidation, reconciliation, version, recovery | marker-scan, estimate-path, scheduler-placement |
+| [release-verification](topics/verification.json) | evidence | review, verification, release, tests, native | execution-start, branch-suite, distributed-checks, cache-fanout |
 | [repair-interleavings](topics/derivation-and-state.json) | evidence | tests, layers, concurrency, revision, ordering, dirty | recursive-refresh, eventual-dag, independent-recompute, worker-takeover |
 | [replay-decision](topics/feedback.json) | proposal | feedback, replay, determinism, cost, cpu | feedback-open, eligibility-first, stable-ranking |
 | [request-identity](topics/async-contract.json) | proposal | hooks, activation, idempotency, triggers, timers, async, registry | transition-once, work-progress, event-identity, handler-registry, lease-outcome |
