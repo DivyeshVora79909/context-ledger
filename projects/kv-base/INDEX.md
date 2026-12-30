@@ -14,7 +14,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [branch-suite](topics/verification.json) | evidence | review, tests, baseline, verification | contract-review, review-risks |
 | [business-function-boundary](topics/derivation-and-state.json) | rule | derivation, summaries | — |
 | [cache-choice](topics/decision-policy.json) | decision | dragonfly, distributed, ram, cache, placement, scaling, cost | ram-budget, scheduler-placement, dynamic-placement, lane-capacity, dragonfly-scope, server-presence |
-| [cache-fanout](topics/verification.json) | evidence | review, dragonfly, scheduler, performance, projection | cache-choice, release-verification, multi-child-policy, independent-workers |
+| [cache-fanout](topics/verification.json) | evidence | review, dragonfly, scheduler, performance, projection | cache-choice, release-verification, placement-review |
 | [candidate-sweep](topics/server-trials.json) | evidence | tests, fairness, workers, priority, scheduler, memory | stable-ranking, fairness-trial, ranking-coverage |
 | [challenge-limit](topics/review-evidence.json) | evidence | review, capacity, passkey, concurrency | verified-contact, external-passkeys |
 | [child-event-kind](topics/dispatch-and-delivery.json) | rule | state, history, normalization, membership, transitions | job-record, state-histories, guard-summary, command-contract |
@@ -67,6 +67,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [job-record](topics/job-summary.json) | decision | async, jobs, state, timeline | state-histories, job-view |
 | [job-view](topics/job-summary.json) | proposal | async, join, projection, owner, tenant | multi-child-policy, single-parent-limit, atomic-final-checks |
 | [join-witnesses](topics/verification.json) | proposal | tests, join, quota | job-view, test-first |
+| [joined-review](topics/verification.json) | evidence | verification, joins, review, tests | join-witnesses, multi-child-policy, release-verification, placement-review, retry-eviction |
 | [joint-eligibility](topics/decision-policy.json) | proposal | tests, ranking, summary, memory, eligibility, information | decision-schema, ranking-coverage, merge-statistics |
 | [lane-allocation](topics/dispatch-and-delivery.json) | decision | lanes, workers, capacity, host, webhooks | lane-capacity, shared-claim, webhook-concurrency |
 | [lane-capacity](topics/dispatch-and-delivery.json) | proposal | feedback, workers, webhooks, memory, capacity, recovery | feedback-policy, waiting-inventory, lease-outcome |
@@ -88,6 +89,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [owner-example](topics/root-storage.json) | evidence | owner, example, analytics, derived | derived-tree, tenant-isolation |
 | [packed-parity](topics/review-evidence.json) | evidence | review, layout, packing, ordering, rebuild | shared-multiorder, exact-avl |
 | [participant-role](topics/catalog-and-indexes.json) | fact | membership, resource, participants | unique-membership |
+| [placement-review](topics/verification.json) | evidence | scheduler, distributed, placement, review, priority | independent-workers, multi-index-policy, cache-fanout, distributed-checks, retry-eviction |
 | [point-summary](topics/root-storage.json) | fact | roots, keys, complexity, contention, estimates | estimate-path, write-cost, marker-layout |
 | [policy-inputs](topics/decision-policy.json) | open | schema, scheduling, cpu, memory, time, constraints, defaults | resource-conditions, feedback-open, job-record, multi-index-policy |
 | [prepared-catalog](topics/catalog-and-indexes.json) | decision | catalog, declarations | — |
@@ -121,6 +123,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [resource-event-set](topics/async-contract.json) | rule | async, resources, membership, history, transitions | child-event-kind, command-contract, transition-once |
 | [resource-signals](topics/feedback.json) | proposal | cpu, memory, capacity, normalization | eligibility-first, feedback-open |
 | [resume-policy](topics/job-execution.json) | open | handler, retry, parked, recovery | lease-outcome |
+| [retry-eviction](topics/verification.json) | evidence | scheduler, review, retry, memory, eviction, regression | work-progress, placement-review, test-first, acceptance |
 | [review-handoff](topics/verification.json) | decision | workflow, review, execution, handoff, tests | test-first, general/delegation, branch-suite, contract-review, handoff-gates |
 | [review-risks](topics/verification.json) | evidence | verification, storage, audit | — |
 | [rule-dependencies](topics/async-contract.json) | proposal | schema, dependencies, compiler, validation, summary, automation | prepared-catalog, tracked-dependency, topological-settlement, command-contract, guard-summary, atomic-final-checks |
