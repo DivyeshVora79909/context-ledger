@@ -85,6 +85,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [model-choice](topics/decision-policy.json) | open | model, neural, prediction, feedback, cost, latency, measurement | decision-schema, replay-decision, joint-eligibility, deferred-tools |
 | [multi-child-policy](topics/open-boundaries.json) | open | join, fan-in, dependencies | job-view, join-witnesses, single-parent-limit, topological-settlement |
 | [multi-index-policy](topics/dispatch-and-delivery.json) | decision | scheduler, priority, feedback, ranking, time, model | eligibility-first, scheduling-views, replay-decision, ranking-coverage |
+| [multi-slot-dispatch](topics/verification.json) | proposal | review, placement, scheduler, tests | dispatch-review, distributed-checks, execution-witnesses |
 | [mutable-order](topics/identity-and-edges.json) | rule | keys, ordering, update, cursor | reference-checks, foundations/interval-stabbing |
 | [ordered-validation](topics/settlement.json) | rule | validation, prefix, balance, monoid, state | summary-checks, merge-statistics, foundations/summary-laws |
 | [owner-example](topics/root-storage.json) | evidence | owner, example, analytics, derived | derived-tree, tenant-isolation |
