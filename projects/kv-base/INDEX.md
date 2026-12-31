@@ -29,6 +29,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [delivery-witnesses](topics/dispatch-and-delivery.json) | proposal | webhooks, ordering, coalescing, tests, retry | test-first, reactivity-services-webhooks |
 | [delta-trial](topics/cache-trials.json) | evidence | tests, kv, cache, concurrency, recovery, sqlite | durable-deltas, independent-recompute, work-progress |
 | [derived-tree](topics/root-storage.json) | fact | derived, roots, storage, keys | marker-layout, owner-example |
+| [dispatch-review](topics/verification.json) | evidence | review, retry, scheduler, cache, priority, verification | retry-eviction, placement-review, cache-fanout, distributed-checks, multi-index-policy |
 | [distributed-checks](topics/distributed-scheduling.json) | proposal | tests, workers, distributed, recovery, latency | warm-cache-witness, shared-claim, execution-witnesses |
 | [distributed-transactions](topics/async-contract.json) | rule | distributed, transactions, kv, workers, storage, atomic | shared-claim, cache-choice, atomic-final-checks, scheduler-placement |
 | [dragonfly-scope](topics/cache-trials.json) | fact | dragonfly, cache, prediction, contention, replication | cache-choice, runtime-prediction, host-report |
