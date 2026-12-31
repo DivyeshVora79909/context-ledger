@@ -61,6 +61,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [handler-registry](topics/job-execution.json) | proposal | async, handler, registry, parked, recovery | resume-policy |
 | [handoff-gates](topics/verification.json) | proposal | gates, acceptance, deployment, review | acceptance, contract-review, distributed-checks, execution-witnesses |
 | [history-parity](topics/review-evidence.json) | evidence | review, transitions, history, integrity | state-histories, transition-authority |
+| [host-placement](topics/verification.json) | evidence | scheduler, deployment, placement, verification | slot-verification, retry-coordination, acceptance |
 | [host-report](topics/distributed-scheduling.json) | proposal | workers, reports, capacity, prediction, reconciliation, placement | independent-workers, refresh-signal, decision-schema, feedback-policy, level-prediction, server-presence |
 | [inbox-baseline](topics/dispatch-and-delivery.json) | fact | webhooks, provider, headers, inbox, transaction | event-identity, lease-outcome |
 | [independent-recompute](topics/derivation-and-state.json) | rule | recompute, audit | — |
@@ -91,6 +92,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [owner-example](topics/root-storage.json) | evidence | owner, example, analytics, derived | derived-tree, tenant-isolation |
 | [packed-parity](topics/review-evidence.json) | evidence | review, layout, packing, ordering, rebuild | shared-multiorder, exact-avl |
 | [participant-role](topics/catalog-and-indexes.json) | fact | membership, resource, participants | unique-membership |
+| [placement-limits](topics/verification.json) | evidence | scheduler, fairness, recovery, placement, verification | slot-verification, eligibility-first, work-progress, execution-witnesses |
 | [placement-review](topics/verification.json) | evidence | scheduler, distributed, placement, review, priority | independent-workers, multi-index-policy, cache-fanout, distributed-checks, retry-eviction |
 | [point-summary](topics/root-storage.json) | fact | roots, keys, complexity, contention, estimates | estimate-path, write-cost, marker-layout |
 | [policy-inputs](topics/decision-policy.json) | open | schema, scheduling, cpu, memory, time, constraints, defaults | resource-conditions, feedback-open, job-record, multi-index-policy |
@@ -125,6 +127,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [resource-event-set](topics/async-contract.json) | rule | async, resources, membership, history, transitions | child-event-kind, command-contract, transition-once |
 | [resource-signals](topics/feedback.json) | proposal | cpu, memory, capacity, normalization | eligibility-first, feedback-open |
 | [resume-policy](topics/job-execution.json) | open | handler, retry, parked, recovery | lease-outcome |
+| [retry-coordination](topics/verification.json) | evidence | scheduler, retry, effects, recovery, verification | retry-eviction, dispatch-review, transition-once, distributed-transactions |
 | [retry-eviction](topics/verification.json) | evidence | scheduler, review, retry, memory, eviction, regression | work-progress, placement-review, test-first, acceptance |
 | [review-handoff](topics/verification.json) | decision | workflow, review, execution, handoff, tests | test-first, general/delegation, branch-suite, contract-review, handoff-gates |
 | [review-risks](topics/verification.json) | evidence | verification, storage, audit | — |
@@ -141,6 +144,7 @@ Filter by ID, kind or tag. Open the matching topic only.
 | [shared-events](topics/job-summary.json) | proposal | polymorphic, state, permissions | transition-authority, reference-checks |
 | [shared-multiorder](topics/catalog-and-indexes.json) | fact | index, packing, overlay, coalescing | unique-membership |
 | [single-parent-limit](topics/job-summary.json) | fact | async, join, derived, implementation | derived-tree |
+| [slot-verification](topics/verification.json) | evidence | scheduler, placement, tests, verification | multi-slot-dispatch, distributed-checks, placement-limits |
 | [sparse-pairs](topics/identity-and-edges.json) | proposal | edges, many-to-many, warehouse, product | unique-membership, reference-checks |
 | [stable-ranking](topics/feedback.json) | proposal | feedback, ranking, scheduler, starvation, time | scheduling-views, resource-signals |
 | [stable-sort](topics/identity-and-edges.json) | proposal | uuid, identity, ordering, timestamp | mutable-order |
